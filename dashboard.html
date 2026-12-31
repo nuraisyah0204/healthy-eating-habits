@@ -258,11 +258,28 @@ body {
 }
 
 /* VIDEO */
-.video-container {
-    max-width: 900px;
-    margin: auto;
-    overflow: hidden;
+.video-card {
+    height: 100%;
+    border: none;
     border-radius: 20px;
+    overflow: hidden;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.video-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px #38664126 !important;
+}
+
+.video-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.video-card .card-body {
+    padding: 20px;
 }
 
 /* FOOTER */
@@ -335,7 +352,8 @@ footer {
 }
 
 [data-bs-theme="dark"] .tip-card,
-[data-bs-theme="dark"] .learning-card {
+[data-bs-theme="dark"] .learning-card,
+[data-bs-theme="dark"] .video-card {
     background: #252b25;
     color: #f1f1f1;
 }
@@ -522,21 +540,104 @@ footer {
         </div>
     </section>
 
-    <!-- VIDEO -->
-    <section class="my-5">
+    <!-- FOUR GROUP-MADE VIDEOS -->
+    <section class="my-5" id="watch-videos">
+
         <h2 class="section-title text-center fw-bold">
             <i class="bi bi-play-circle"></i> Watch and Learn
         </h2>
-        <p class="text-center mb-4">Explore healthy eating through educational videos.</p>
 
-        <div class="video-container shadow-sm">
-            <div class="ratio ratio-16x9">
-                <iframe src="https://www.youtube.com/embed/kvlWTI672sk"
-                        title="Healthy Eating Educational Video"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        allowfullscreen></iframe>
+        <p class="text-center mb-4">
+            Explore healthy eating through our four educational videos.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- VIDEO 1 -->
+            <div class="col-md-6">
+                <div class="card video-card shadow-sm">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="videos/video1.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">
+                            <i class="bi bi-apple"></i> Video 1: Meet Healthy Foods
+                        </h5>
+                        <p class="mb-0">
+                            Discover different types of healthy foods,
+                            including fruits, vegetables, grains and protein-rich foods.
+                        </p>
+                    </div>
+                </div>
             </div>
+
+            <!-- VIDEO 2 -->
+            <div class="col-md-6">
+                <div class="card video-card shadow-sm">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="videos/video2.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">
+                            <i class="bi bi-egg-fried"></i> Video 2: Build a Balanced Plate
+                        </h5>
+                        <p class="mb-0">
+                            Learn how to combine different food groups
+                            to create a balanced and nutritious meal.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIDEO 3 -->
+            <div class="col-md-6">
+                <div class="card video-card shadow-sm">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="videos/video3.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">
+                            <i class="bi bi-heart-pulse"></i> Video 3: Healthy Eating Habits
+                        </h5>
+                        <p class="mb-0">
+                            Learn simple daily habits such as washing hands,
+                            eating a healthy breakfast, including fruits and vegetables,
+                            and drinking enough water.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIDEO 4 -->
+            <div class="col-md-6">
+                <div class="card video-card shadow-sm">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="videos/video4.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">
+                            <i class="bi bi-person-walking"></i> Video 4: Stay Active and Healthy
+                        </h5>
+                        <p class="mb-0">
+                            Understand the importance of physical activities,
+                            drinking enough water and maintaining a healthy lifestyle.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 
@@ -654,6 +755,7 @@ footer {
             </div>
         </div>
     </section>
+
 </main>
 
 <!-- FOOTER -->
