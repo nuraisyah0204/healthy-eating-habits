@@ -810,6 +810,27 @@ document.querySelectorAll(
         }, 600);
     });
 });
+
+
+/* AUTO-PAUSE OTHER VIDEOS */
+const allVideos = document.querySelectorAll(".video-card video");
+
+allVideos.forEach(function(video) {
+
+    video.addEventListener("play", function() {
+
+        allVideos.forEach(function(otherVideo) {
+
+            if (otherVideo !== video) {
+                otherVideo.pause();
+            }
+
+        });
+
+    });
+
+});
+
 </script>
 
 </body>
